@@ -15,12 +15,12 @@
 </p>
 
 <p align="center">
-  ![Java](https://img.shields.io/badge/Java-21-orange?logo=openjdk)
-  ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.4-brightgreen?logo=springboot)
-  ![React](https://img.shields.io/badge/React-TypeScript-blue?logo=react)
-  ![MySQL](https://img.shields.io/badge/MySQL-8.4-blue?logo=mysql)
-  ![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker)
-  ![License](https://img.shields.io/badge/License-MIT-lightgrey)
+  <img src="https://img.shields.io/badge/Java-21-orange?logo=openjdk" alt="Java 21" />
+  <img src="https://img.shields.io/badge/Spring_Boot-3.4-brightgreen?logo=springboot" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/React-TypeScript-blue?logo=react" alt="React TypeScript" />
+  <img src="https://img.shields.io/badge/MySQL-8.4-blue?logo=mysql" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker" alt="Docker Compose" />
+  <img src="https://img.shields.io/badge/License-GPL--3.0-blue" alt="GPL 3.0 License" />
 </p>
 
 ---
