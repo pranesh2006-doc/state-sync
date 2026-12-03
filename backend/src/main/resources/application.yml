@@ -1,0 +1,46 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: statesync-api
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:mysql://localhost:3306/statesync?useSSL=false&allowPublicKeyRetrieval=true}
+    username: ${SPRING_DATASOURCE_USERNAME:statesync}
+    password: ${SPRING_DATASOURCE_PASSWORD:statesync}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: UTC
+  flyway:
+    enabled: true
+
+jwt:
+  secret: ${JWT_SECRET:local-dev-jwt-secret-change-me-please-32b}
+  access-ttl-seconds: 900
+  refresh-ttl-days: 14
+
+statesync:
+  protocol-version: 1
+  snapshot-hmac-key: ${STATESYNC_SNAPSHOT_HMAC_KEY:}
+  snapshot-hmac-key-id: ${STATESYNC_SNAPSHOT_HMAC_KEY_ID:v1}
+  max-patch-bytes: 32768
+  max-field-keys: 200
+  max-string-length: 8000
+  sensitive-key-patterns:
+    - "(?i).*password.*"
+    - "(?i).*ssn.*"
+    - "(?i).*secret.*"
+    - "(?i).*token.*"
+    - "(?i).*pan.*"
+    - "(?i).*card.?number.*"
+
+springdoc:
+  api-docs:
+    path: /api/v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html

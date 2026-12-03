@@ -1,0 +1,15 @@
+target/
+node_modules/
+dist/
+.idea/
+.vscode/
+*.iml
+.env
+.env.local
+*.log
+.DS_Store
+frontend/dev-dist/
+frontend/tsconfig.tsbuildinfo
+evidence.json
+backend/.mvn/wrapper/maven-wrapper.jar
+.github/modernize/

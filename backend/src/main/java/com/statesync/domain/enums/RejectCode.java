@@ -1,0 +1,13 @@
+package com.statesync.domain.enums;
+
+public enum RejectCode {
+    VALIDATION_FAILED,
+    SENSITIVE_FIELD,
+    PAYLOAD_TOO_LARGE,
+    UNKNOWN_UI_KEY,
+    SESSION_ARCHIVED,
+    SESSION_NOT_FOUND,
+    BASE_VERSION_AHEAD,
+    OPERATION_ID_REUSE,
+    INVALID_SUPERSEDES
+}

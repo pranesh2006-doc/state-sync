@@ -1,0 +1,21 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+jwt:
+  secret: test-jwt-secret-please-change-32bytes!!
+  access-ttl-seconds: 900
+  refresh-ttl-days: 14
+statesync:
+  protocol-version: 1
+  auth-rate-limit-per-minute: 500
+  max-patch-bytes: 32768
+  max-field-keys: 200
+  max-string-length: 8000
+  sensitive-key-patterns:
+    - "(?i).*password.*"
+    - "(?i).*ssn.*"
+    - "(?i).*secret.*"
+    - "(?i).*token.*"
